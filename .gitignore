@@ -1,0 +1,34 @@
+# Laravel / PHP
+/vendor
+/node_modules
+/.env
+/.idea
+/.vscode
+/.phpunit.result.cache
+/storage/*.key
+/public/hot
+/public/storage
+/storage/framework/cache/data
+/storage/logs
+/storage/app/public
+/storage/debugbar
+/.sass-cache
+/.cache
+
+# Node
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+*.iml
+.idea/
+.vscode/
